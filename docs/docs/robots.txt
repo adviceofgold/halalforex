@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://adviceofgold.github.io/halalforex/sitemap.xml
