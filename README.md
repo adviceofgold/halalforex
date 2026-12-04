@@ -1,42 +1,95 @@
-# HalalForex Legal Website
+# HalalForex — Official Website and Legal Documentation
 
-Public legal-documentation site for the HalalForex Telegram bot and related services.
+This repository is the official public website and legal-documentation home for HalalForex.
 
-## Files
+Repository: https://github.com/adviceofgold/halalforex/
 
-- `docs/index.html` — Privacy Policy (GitHub Pages home page)
+## GitHub Pages configuration
+
+This repository already uses a `docs/` publishing directory. Keep the repository name and folder structure.
+
+1. Upload/replace the contents of this package in the existing `adviceofgold/halalforex` repository.
+2. Keep the `docs/` folder at the repository root.
+3. In **Settings → Pages**, select **Deploy from a branch**.
+4. Select branch `main` and folder `/docs`.
+5. Save and wait for deployment.
+
+Expected project site URL:
+`https://adviceofgold.github.io/halalforex/`
+
+Check the exact published URL shown in **Settings → Pages** before sharing it.
+
+## Website pages
+
+- `docs/index.html` — HalalForex homepage
+- `docs/about/index.html` — About HalalForex / Halal ICT Engine
+- `docs/bot/index.html` — Telegram bot profile, description and command reference
+- `docs/channels/index.html` — Public and VIP channel overview
+- `docs/channels/public.html` — Public channel details and publishing rules
+- `docs/channels/vip.html` — Private VIP channel details and access lifecycle
+- `docs/subscriptions/index.html` — Signals, VIP and Complete product structure
+- `docs/privacy.html` — Privacy Policy (use this URL in BotFather)
 - `docs/terms.html` — Terms of Service
-- `docs/disclaimer.html` — Trading Disclaimer
-- `docs/contact.html` — Contact details
+- `docs/disclaimer.html` — Trading Risk Disclaimer
+- `docs/contact.html` — Contact information
+- `docs/sitemap.xml` — Sitemap
 
-## Before publishing
+## Important URL change
 
-1. Replace every `[INSERT ...]` placeholder.
-2. Confirm the actual data collected by the deployed bot and remove any feature not enabled.
-3. Confirm the actual providers, hosting regions, retention periods, support contact and legal operator identity.
-4. Review the documents for applicable jurisdictions with a qualified legal professional.
-5. Never add bot tokens, OAuth secrets, API keys, database files, customer records or private invite links to this repository.
+The existing repository used `docs/index.html` as its Privacy Policy. In this adapted website, `docs/index.html` becomes the homepage and the Privacy Policy moves to:
 
-## Publish with GitHub Pages
+`https://adviceofgold.github.io/halalforex/privacy.html`
 
-1. Create a **public** repository named `halalforex-legal`.
-2. Upload this repository's contents, preserving the `docs/` folder.
-3. Open repository **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/docs`, then click **Save**.
-6. Wait for deployment. GitHub Pages will show the published URL in Settings → Pages.
-7. Test the homepage and each document in a private/incognito browser window.
+After publishing, verify that exact URL and update the Privacy Policy URL in @BotFather. Do not continue using the old homepage URL as the privacy-policy URL.
 
-The expected project-site URL is:
+## Proposed Telegram identity — verify before publication
 
-`https://YOUR-GITHUB-USERNAME.github.io/halalforex-legal/`
+- Bot display name: `HalalForex`
+- Bot username: `@HalalForexBot` (proposed; confirm it is registered)
+- Public channel display name: `HalalForex | Public`
+- Public channel username: `@HalalForexPublic` (proposed; confirm it is registered)
+- VIP channel display name: `HalalForex | VIP`
+- VIP channel: private; do not publish its invite link or a public username.
 
-Replace `YOUR-GITHUB-USERNAME` with the exact GitHub username. Do not enter this placeholder URL in BotFather.
+## Product architecture represented
 
-## Telegram
+- Public channel: education, market commentary, announcements and selected successful paper-trading examples only. Label simulated results clearly; never represent them as live returns.
+- VIP channel: private premium shared analysis/signals and verified reporting for entitled members.
+- VIP execution: individual per-user execution, separate from payment processing; initial environment is demo.
+- Intended payment methods: Whop and Telegram Stars.
+- Intended products: Signals, VIP and Complete.
+- Intended trial: three days, only where the live backend confirms eligibility.
 
-In `@BotFather`, use `/mybots`, select `@HalalForexBot`, open **Bot Settings / Edit Bot / Edit Privacy Policy** (menu labels can vary), and paste the verified HTTPS URL shown by GitHub Pages. If that menu is not available, use BotFather's current bot-editing interface and its privacy-policy setting.
+Do not advertise any payment provider, trial, command, execution capability or feature unless it is actually implemented, tested and available.
 
-## Updates
+## Complete before public launch
 
-Edit the relevant file in `docs/` and commit the change. GitHub Pages republishes from the configured branch and folder.
+Replace all `[[...]]` placeholders throughout the site:
+- Legal operator/business name and country/address as legally required
+- Publication/effective date
+- Monitored support and privacy email addresses
+- Support Telegram contact, if used
+- Minimum age and applicable eligibility rules
+- Actual data-retention periods for account, payment, broker, support and log records
+- Governing law and dispute venue
+- Real prices, billing periods, trial conditions, cancellation and refund terms
+
+Confirm the actual production data flows, hosting regions and third-party providers. Obtain qualified legal review. If operating from Morocco, assess applicable Moroccan data-protection requirements and CNDP obligations.
+
+## Security — never commit
+
+Keep trading-engine source private unless you intentionally want it public. Never upload:
+- Telegram bot tokens or private VIP invite links
+- Whop API keys, webhook secrets or customer/payment exports
+- cTrader OAuth client secrets, access/refresh tokens or broker credentials
+- `.env` files, private keys, certificates, database files, logs or user records
+
+If a secret is committed, revoke/rotate it immediately. Deleting it in a later commit does not make it safe.
+
+## Future custom domain
+
+No domain is needed now. GitHub Pages works with the project URL above. Later, add a custom domain in **Settings → Pages**, configure the DNS records GitHub displays, enable HTTPS after verification, and update BotFather/payment-provider policy URLs. The site uses relative internal links to make a future domain migration easier.
+
+## Legal notice
+
+The legal pages are project-specific drafting templates, not legal advice or a guarantee of compliance. Publish only after completing placeholders and obtaining appropriate review.
