@@ -51,3 +51,11 @@ In GitHub, open **Settings → Pages**, select **Deploy from a branch**, choose 
 ## Updating the design
 
 Edit `docs/assets/style.css` for styling and `docs/assets/site.js` for the mobile navigation behavior. Pages use shared, relative-to-site-root asset URLs for GitHub Pages project hosting.
+
+
+## Latest revision — 4 December 2026
+
+- Refreshed the complete site package while preserving the `main` → `/docs` GitHub Pages deployment.
+- Privacy Policy contains the supplied 15-section text, including the Saudi PDPL review note, third-party providers, international transfers, retention, rights, cookies and contact details.
+- Terms and Disclaimer remain clearly marked as drafts where facts or legal review are outstanding.
+- Unknown facts have not been invented. Bracketed legal and operational items must be completed using verified information before launch.
